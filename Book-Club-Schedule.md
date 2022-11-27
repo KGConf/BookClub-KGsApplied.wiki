@@ -1,0 +1,15 @@
+# Session schedule
+
+There will be 3 sessions on the following schedule:
+
+## Session 1, **November 29th, 2022, from 10:30 to 11:30 EDT** (4:30 to 5:30 CEST): [Wiki page]()
+
+Chapters 1 and 2 will introduce the main concepts and overview of the entire book content.
+
+## Session 2, **December 6th, 2022, from 10:30 to 11:30 EDT** (4:30 to 5:30 CEST): [Wiki page]()
+
+Chapters 3 and 4, in which we will discuss knowledge graph building from structured data (with examples and hands-on)
+
+## Session 3, **December 13th, 2022, from 10:30 - 11:30 EDT** (4:30 to 5:30 CEST): [Wiki page]()
+
+Chapter 5, in which we will discuss how to build KG from textual data.
